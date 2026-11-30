@@ -19,3 +19,6 @@ matplotlib: 3.11.2
 
 ## E3: Branching
 branch_check adds a roll-number print line and is merged into main.
+
+## E4: Conflict resolution
+I kept the branch_a version, `Drain-to-Source Voltage (V)`. It is the fully spelled-out label, so it is unambiguous for any reader of the plot, and the extra branch_b annotation added no information.
