@@ -75,3 +75,15 @@ KP     = 1.3812e-04 A/V^2,  W/L = 22.22
 Level 1 parameters: VTO = -0.4884 V, KP = 1.3812e-04, LAMBDA = 0.02
 Level 3 parameters: THETA = 0.1, VMAX = 1e+07 cm/s, ETA = 0.001, KAPPA = 0.05
 ```
+
+## How to run
+Requires Python 3 with numpy, pandas, matplotlib and openpyxl. Run from the repository root
+(add `MPLBACKEND=Agg` in front of `python3` to skip the plot windows):
+- `python3 check_setup.py` : version check and test plot (E1-E3, E5)
+- `python3 e6_read.py` : reads mosfet_output.csv, prints columns, shape and describe
+- `python3 e7_output_char.py` : ID-VDS family, saves id_vds.png (300 dpi)
+- `python3 e8_conductance.py` : gd plot (gd_vds.png) and ro in kOhm
+- `python3 e9_transconductance.py` : reads mosfet_transfer.csv, ID and gm plot with peak gm, saves gm_transfer.png
+- `python3 e10_threshold.py` : VT by linear extrapolation, saves vt_extraction.png
+- `python3 e11_diode.py` : reads diode_iv.csv, saves diode_iv.png (350 dpi)
+- `python3 e12_mosfet.py` : SPICE Level 1 and Level 3 plots, saves mosfet_level1.png and mosfet_level3.png (350 dpi)
