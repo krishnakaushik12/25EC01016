@@ -16,3 +16,6 @@ matplotlib: 3.11.2
 * 1c71fe8 E2: add .gitignore with log and out patterns
 * 9b402c0 E1: add environment check script and its terminal output
 ```
+
+## E3: Branching
+branch_check adds a roll-number print line and is merged into main.
