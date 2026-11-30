@@ -64,3 +64,14 @@ slope = 0.3800 mA/V, intercept = -0.5500 mA
 V_GS-axis intercept = 1.447 V
 V_T = 1.397 V
 ```
+
+## E12: parameter calculations and model parameters
+```
+Cox    = 3.4531e-07 F/cm^2
+phiF   = 0.3466 V
+phi_ms = -0.8566 V
+VT     = -0.4884 V
+KP     = 1.3812e-04 A/V^2,  W/L = 22.22
+Level 1 parameters: VTO = -0.4884 V, KP = 1.3812e-04, LAMBDA = 0.02
+Level 3 parameters: THETA = 0.1, VMAX = 1e+07 cm/s, ETA = 0.001, KAPPA = 0.05
+```
