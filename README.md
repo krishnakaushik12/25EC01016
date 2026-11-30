@@ -48,3 +48,11 @@ gd (mean of np.gradient) = 1.3217 mS
 gd (straight-line fit)   = 0.9509 mS
 ro = 1/gd = 1.05 kOhm
 ```
+
+## E9: peak transconductance
+```
+V_DS = 0.1 V: peak gm = 0.3800 mS at V_GS = 5.000 V
+V_DS = 1.0 V: peak gm = 3.8000 mS at V_GS = 3.500 V
+V_DS = 3.0 V: peak gm = 11.4000 mS at V_GS = 5.000 V
+V_DS = 5.0 V: peak gm = 12.7200 mS at V_GS = 5.000 V
+```
