@@ -1,0 +1,4 @@
+V_DS = 0.1 V, fit window V_GS = 3.50 to 5.00 V
+slope = 0.3800 mA/V, intercept = -0.5500 mA
+V_GS-axis intercept = 1.447 V
+V_T = 1.397 V
