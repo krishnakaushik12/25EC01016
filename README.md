@@ -40,3 +40,11 @@ min     2.00000   0.000000   0.000000
 75%     4.25000   4.000000  12.255000
 max     5.00000   5.000000  24.150000
 ```
+
+## E8: output resistance at highest VGS
+```
+Highest V_GS = 5.0 V, saturation taken as V_DS >= 2.5 V
+gd (mean of np.gradient) = 1.3217 mS
+gd (straight-line fit)   = 0.9509 mS
+ro = 1/gd = 1.05 kOhm
+```

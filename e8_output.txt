@@ -1,0 +1,4 @@
+Highest V_GS = 5.0 V, saturation taken as V_DS >= 2.5 V
+gd (mean of np.gradient) = 1.3217 mS
+gd (straight-line fit)   = 0.9509 mS
+ro = 1/gd = 1.05 kOhm
